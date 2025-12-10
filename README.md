@@ -1,0 +1,2 @@
+# Sampa-store
+Logo
